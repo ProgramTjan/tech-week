@@ -110,5 +110,21 @@
     "evalAfterPlayed": -4.86,
     "theme": "stille zet / mat",
     "uitleg": "Met 31.Qf5! dreigt wit 32.Qxh7 mat, omdat de toren op d7 het veld h7 dekt, en tegelijk valt de dame f6 aan. Stockfish vindt na 31.Qf5 een gedwongen mat in 8. Na 31.Qh5? weert zwart zich met 31...Qg8 en staat zwart volgens Stockfish ongeveer 4,9 pionnen beter."
+  },
+  {
+    "id": "IqScBqDZ-8b",
+    "gameUrl": "https://lichess.org/IqScBqDZ#16",
+    "date": "2026-11-29",
+    "opponent": "asguesser",
+    "color": "black",
+    "moveNumber": 8,
+    "fen": "r1bq1rk1/pppnppbp/5np1/4P3/8/2N2N2/PPP1BPPP/R1BQ1RK1 b - - 0 8",
+    "sideToMove": "b",
+    "bestMove": "Ng4",
+    "playedMove": "Ne8",
+    "evalBefore": 0.96,
+    "evalAfterPlayed": -3.61,
+    "theme": "actieve verdediging / vork op e6",
+    "uitleg": "Met 8...Ng4! valt zwart meteen de pion op e5 aan en blijft het paard op d7 klaar om naar e5 te springen. Op 9.e6 volgt 9...Nde5 en zwart staat volgens Stockfish ongeveer +1. Na het passieve 8...Ne8? breekt wit met 9.e6 fxe6 10.Ng5 door en dreigt het paard op e6 de dame en de toren tegelijk te vorken; Stockfish geeft dan ongeveer -3.6."
   }
 ]
