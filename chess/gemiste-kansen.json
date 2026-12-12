@@ -126,5 +126,21 @@
     "evalAfterPlayed": -3.61,
     "theme": "actieve verdediging / vork op e6",
     "uitleg": "Met 8...Ng4! valt zwart meteen de pion op e5 aan en blijft het paard op d7 klaar om naar e5 te springen. Op 9.e6 volgt 9...Nde5 en zwart staat volgens Stockfish ongeveer +1. Na het passieve 8...Ne8? breekt wit met 9.e6 fxe6 10.Ng5 door en dreigt het paard op e6 de dame en de toren tegelijk te vorken; Stockfish geeft dan ongeveer -3.6."
+  },
+  {
+    "id": "X7Jyv3em-18b",
+    "gameUrl": "https://lichess.org/X7Jyv3em#36",
+    "date": "2026-12-06",
+    "opponent": "Viktor1406",
+    "color": "black",
+    "moveNumber": 18,
+    "fen": "3r3r/p1kn1p1p/B1p3p1/4qp2/8/4B3/PP2QPPP/5RK1 b - - 3 18",
+    "sideToMove": "b",
+    "bestMove": "f4",
+    "playedMove": "Nb6",
+    "evalBefore": 2.94,
+    "evalAfterPlayed": -6.89,
+    "theme": "aftrekaanval / e-lijn",
+    "uitleg": "Met 18...f4! valt zwart de loper op e3 aan, die vastgepend staat voor de witte dame op e2, en zwart blijft volgens Stockfish ongeveer +2,9 staan. Na 18...Nb6? speelt wit 19.Bxb6+ met schaak: de loper verlaat de e-lijn, de dame op e2 valt de zwarte dame op e5 aan en na 19...Kxb6 20.Qxe5 is zwart zijn dame kwijt. Stockfish geeft dan ongeveer -6,9."
   }
 ]
