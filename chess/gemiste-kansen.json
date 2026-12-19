@@ -142,5 +142,21 @@
     "evalAfterPlayed": -6.89,
     "theme": "aftrekaanval / e-lijn",
     "uitleg": "Met 18...f4! valt zwart de loper op e3 aan, die vastgepend staat voor de witte dame op e2, en zwart blijft volgens Stockfish ongeveer +2,9 staan. Na 18...Nb6? speelt wit 19.Bxb6+ met schaak: de loper verlaat de e-lijn, de dame op e2 valt de zwarte dame op e5 aan en na 19...Kxb6 20.Qxe5 is zwart zijn dame kwijt. Stockfish geeft dan ongeveer -6,9."
+  },
+  {
+    "id": "flmYuQfo-9w",
+    "gameUrl": "https://lichess.org/flmYuQfo#17",
+    "date": "2026-12-12",
+    "opponent": "GK0815",
+    "color": "white",
+    "moveNumber": 9,
+    "fen": "rn1qk2r/1b1p1ppp/p3pn2/1pb5/3NP3/4BP2/PPPNB1PP/R2QK2R w KQkq - 1 9",
+    "sideToMove": "w",
+    "bestMove": "Nxe6",
+    "playedMove": "O-O",
+    "evalBefore": 2.21,
+    "evalAfterPlayed": -1.08,
+    "theme": "aftrekaanval / ongedekte loper op c5",
+    "uitleg": "Met 9.Nxe6! valt wit de zwarte dame op d8 aan en opent tegelijk een aftrekaanval van de loper op e3 tegen de ongedekte loper op c5. Na 9...fxe6 10.Bxc5 wint wit een gezonde pion met betere structuur (+2,2 volgens Stockfish). Na het rustige 9.O-O? krijgt zwart met 9...e5! meteen tegenspel op het paard op d4 en kantelt de evaluatie naar ongeveer -1,1."
   }
 ]
